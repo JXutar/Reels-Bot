@@ -1,0 +1,3 @@
+{ "name": "Reel Studio", "short_name": "Reel Studio", "start_url": "/", "display": "standalone",
+  "background_color": "#F2F4F7", "theme_color": "#0F2A44",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

@@ -1,0 +1,32 @@
+# Reel Studio - Cloudflare Worker (API + website + scheduler)
+name = "reel-studio"
+main = "worker/index.ts"
+compatibility_date = "2026-11-01"
+
+# The React website (built into ./dist) is served by this same Worker.
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+# The database. Create it in the Cloudflare dashboard (Storage & Databases -> D1 -> Create, name: reel-studio)
+# and paste its "Database ID" below. Tables are created automatically on first use.
+[[d1_databases]]
+binding = "DB"
+database_name = "reel-studio"
+database_id = "PASTE-YOUR-D1-DATABASE-ID-HERE"
+
+# Every minute: post reels that are due, check posting progress, renew the Instagram token.
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+GITHUB_REPO = "JXutar/Reels-Bot"
+GITHUB_BRANCH = "main"
+TIMEZONE = "Asia/Kuala_Lumpur"
+
+# Secrets (set in the dashboard: Worker -> Settings -> Variables and Secrets, type "Secret"):
+#   STUDIO_PASSWORD, SESSION_SECRET, ENGINE_SECRET, GITHUB_TOKEN, GEMINI_API_KEY,
+#   IG_USER_ID, IG_ACCESS_TOKEN, CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET
+#   (optional) ANTHROPIC_API_KEY

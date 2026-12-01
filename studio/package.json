@@ -1,0 +1,27 @@
+{
+  "name": "reel-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "profiles": "node scripts/build-profiles.mjs",
+    "build": "node scripts/build-profiles.mjs && vite build",
+    "dev": "node scripts/build-profiles.mjs && vite build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "wrangler": "^4.169.1",
+    "yaml": "^2.9.1"
+  }
+}
