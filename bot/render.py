@@ -165,8 +165,9 @@ AI_HANDLE_Y = 1625
 
 def _is_card(scene: dict) -> bool:
     """Silent text-only scenes (e.g. an end card) are shown as big centred text, no picture."""
-    vis = (scene.get("visual") or "").lower()
-    return not (scene.get("voice") or "").strip() and (not vis or "end card" in vis or "title card" in vis)
+    vis = (scene.get("visual") or "").strip().lower()
+    txt = (scene.get("text") or "").strip().lower()
+    return not (scene.get("voice") or "").strip() and (not vis or vis == txt or "end card" in vis or "title card" in vis)
 
 
 def _scene_picture(script: dict, scene: dict, i: int, profile: dict, work: Path, rng: random.Random):

@@ -408,6 +408,8 @@ def script_from_text(text: str, profile: dict, existing_ids: set[str], today: da
     prompts = meta.get("prompts") if isinstance(meta.get("prompts"), list) else []
     images = meta.get("images") if isinstance(meta.get("images"), list) else []
     for i, sc in enumerate(scenes):
+        if not sc.get("voice"):
+            continue  # silent text cards (e.g. an end card) keep no picture
         if i < len(prompts) and str(prompts[i]).strip():
             sc["visual"] = str(prompts[i]).strip()[:400]
         elif not sc.get("visual"):
