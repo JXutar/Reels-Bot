@@ -15,7 +15,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "reel-studio"
-database_id = "PASTE-YOUR-D1-DATABASE-ID-HERE"
+database_id = "c4675fc9-6801-4793-b158-e27b261ff173"
 
 # Every minute: post reels that are due, check posting progress, renew the Instagram token.
 [triggers]
