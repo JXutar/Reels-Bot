@@ -1,0 +1,43 @@
+name: Studio render
+
+# Started by the Reel Studio website (Make the video). Renders one reel and reports back to the website.
+run-name: "Studio render ${{ inputs.reel_id }}"
+on:
+  workflow_dispatch:
+    inputs:
+      reel_id:
+        description: "Reel id from Reel Studio"
+        required: true
+
+concurrency:
+  group: studio-${{ inputs.reel_id }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Render and send back to Reel Studio
+        run: python -m bot studio-render "$REEL_ID"
+        env:
+          REEL_ID: ${{ inputs.reel_id }}
+          STUDIO_URL: ${{ secrets.STUDIO_URL }}
+          STUDIO_ENGINE_SECRET: ${{ secrets.STUDIO_ENGINE_SECRET }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
