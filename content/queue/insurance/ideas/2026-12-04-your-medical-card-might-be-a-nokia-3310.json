@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-04-your-medical-card-might-be-a-nokia-3310",
+  "profile": "insurance",
+  "title": "Your Medical Card Might Be a Nokia 3310",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "Your medical card might be a Nokia 3310.",
+      "text": "Old phone. Old card.",
+      "visual": "An old brick-style mobile phone sitting next to a generic plastic health card on a wooden table",
+      "style": "hook",
+      "image": "vintage phone card"
+    },
+    {
+      "voice": "It still works. You can call. You can text.",
+      "text": "Still works",
+      "visual": "An old vintage mobile phone screen displaying a simple call icon and a message icon with checkmarks",
+      "image": "old phone icons"
+    },
+    {
+      "voice": "But try sending a video on WhatsApp.",
+      "text": "But...",
+      "visual": "A vintage mobile phone displaying a loading symbol with a red error cross on the screen",
+      "image": "loading error screen"
+    },
+    {
+      "voice": "Old medical cards are the same. They still work.",
+      "text": "Still works... right?",
+      "visual": "An old dusty plastic health card with a faded date stamp resting on a dark surface",
+      "image": "dusty old card"
+    },
+    {
+      "voice": "But limits set years ago may not match what hospital bills cost today.",
+      "text": "Old limits, new prices",
+      "visual": "A short glowing bar chart placed next to a much taller glowing bar chart that is expanding upward",
+      "image": "growing bar chart"
+    },
+    {
+      "voice": "Treatment keeps getting more expensive. A serious illness can run into hundreds of thousands.",
+      "text": "Costs keep rising",
+      "visual": "A line graph on a dark background showing a steady upward trend over time",
+      "image": "rising cost graph"
+    },
+    {
+      "voice": "And once your limit runs out, the rest comes out of your own pocket.",
+      "text": "Then it's on you",
+      "visual": "A glowing wallet icon with small glowing spheres spilling out onto a dark surface",
+      "image": "wallet coins out"
+    },
+    {
+      "voice": "So when did you last check yours? Your annual limit, your lifetime limit, your room and board.",
+      "text": "When did you last check?",
+      "visual": "A blank minimalist checklist floating in the air with glowing bullet points",
+      "image": "blank checklist"
+    },
+    {
+      "voice": "It's not about buying more. It's about knowing whether what you have still fits today.",
+      "text": "Does yours still fit?",
+      "visual": "An old vintage mobile phone morphing into a sleek modern smartphone with a glowing screen",
+      "image": "modern smartphone upgrade"
+    },
+    {
+      "voice": "",
+      "text": "For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Some things are classics, but health coverage needs to keep up with the times.\nKnowing your limits prevents surprises later.\nUnderstanding your policy helps you stay prepared.",
+  "hashtags": [
+    "#InsuranceTips",
+    "#HealthInsurance",
+    "#FinancialEducation",
+    "#SmartMoney"
+  ]
+}

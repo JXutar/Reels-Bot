@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-04-your-parents-were-your-first-medical-car",
+  "profile": "insurance",
+  "title": "Your Parents Were Your First Medical Card",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "You've had a medical card since the day you were born.",
+      "text": "Since day one",
+      "visual": "A conceptual split scene showing a baby bottle icon on the left and a minimalist medical card on the right, flat vector style, soft pastel blue background.",
+      "style": "hook",
+      "image": "baby bottle card"
+    },
+    {
+      "voice": "It was your parents.",
+      "text": "Mum & Dad",
+      "visual": "A minimalist icon of a modern house surrounded by gentle glowing light, flat design, clean aesthetic.",
+      "image": "cozy home icon"
+    },
+    {
+      "voice": "Every fever, every cough, every clinic visit. They paid.",
+      "text": "They paid every bill",
+      "visual": "A cozy modern home dropping golden coins onto icons of a clinical thermometer and small medicine bottles, clean 3D render style.",
+      "image": "coins medicine concept"
+    },
+    {
+      "voice": "Then you grew up and started working.",
+      "text": "First job",
+      "visual": "A minimalist timeline graphic showing a graduation cap transitioning smoothly to an official work payslip on a wooden table.",
+      "image": "graduation first job"
+    },
+    {
+      "voice": "Now, who pays your hospital bills? You do. You're your own insurance company.",
+      "text": "Now it's you",
+      "visual": "A sleek paper document with a glowing protective seal emblem stamped in the center, resting on a clean office desk.",
+      "image": "office desk payslip"
+    },
+    {
+      "voice": "A cold or a fever? You can handle that.",
+      "text": "Small bills: OK",
+      "visual": "A single gold coin completely covering a simple icon of a sneezing face, accompanied by a green checkmark graphic.",
+      "image": "small savings coin"
+    },
+    {
+      "voice": "But a serious illness or accident can cost fifty thousand ringgit or more.",
+      "text": "Big bills: ?",
+      "visual": "A massive towering paper document crushing a frail paper payslip under its heavy weight, realistic studio lighting.",
+      "image": "heavy financial bill"
+    },
+    {
+      "voice": "Could you pay that tomorrow?",
+      "text": "Could you?",
+      "visual": "A heavy floating paper invoice hovering precariously in mid-air over a blank reflective surface, dramatic lighting.",
+      "image": "floating invoice paper"
+    },
+    {
+      "voice": "That's the idea behind a medical card. You pay a small amount, so a big bill doesn't land on you or your family.",
+      "text": "Small cost, big bills covered",
+      "visual": "A heavy stone weight resting safely on a polished metallic shield, while a tiny coin balances on the opposite side.",
+      "image": "shield protection concept"
+    },
+    {
+      "voice": "Your parents protected you for twenty years. Now it's your turn to protect yourself.",
+      "text": "Now it's your turn",
+      "visual": "A cozy family home standing next to a sleek modern document protected by a glowing silver shield.",
+      "image": "family home shield"
+    },
+    {
+      "voice": "",
+      "text": "Figures are illustrations. For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Growing up means taking over the bills your parents used to cover. 🏥 Medical insurance steps in when those unexpected costs get too heavy for one person to carry.",
+  "hashtags": [
+    "#Insurance101",
+    "#FinancialLiteracy",
+    "#MedicalCard",
+    "#Adulting"
+  ]
+}
