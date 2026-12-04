@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075884,
+  "telegram_offset": 182075885,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -217,6 +217,17 @@
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1795766717/reels-bot/2026-11-27-the-house-concept-how-to-build-your-fina.mp4",
       "public_id": "reels-bot/2026-11-27-the-house-concept-how-to-build-your-fina",
       "media_id": "17943667311392547"
+    },
+    "2026-12-04-saved-for-the-mosquito": {
+      "history": [
+        {
+          "status": "failed",
+          "at": "2026-12-04T17:34:57+00:00"
+        }
+      ],
+      "status": "failed",
+      "profile": "insurance",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     }
   },
   "last_publish": {

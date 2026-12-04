@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-04-saved-for-the-mosquito",
+  "profile": "insurance",
+  "title": "Saved for the mosquito",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "He saved six thousand ringgit in a year. A mosquito took all of it.",
+      "text": "RM6,000 → RM0",
+      "visual": "A ceramic piggy bank filled with metallic coins, with a tiny cartoon mosquito flying nearby.",
+      "style": "hook",
+      "image": "piggy bank"
+    },
+    {
+      "voice": "Imagine saving 500 ringgit every single month. That's real discipline.",
+      "text": "RM500 a month",
+      "visual": "A steady stream of shiny coins dropping into a clear glass jar on a wooden table.",
+      "image": "saving coins"
+    },
+    {
+      "voice": "By December, you've got six thousand ringgit put aside.",
+      "text": "RM6,000 saved",
+      "visual": "A wall calendar flipping pages rapidly past various months with a rising pile of cash next to it.",
+      "image": "calendar months"
+    },
+    {
+      "voice": "Then one night in December, a mosquito bite.",
+      "text": "One bite",
+      "visual": "A dark bedroom at night with a single glowing mosquito flying close to the camera.",
+      "image": "mosquito night"
+    },
+    {
+      "voice": "Dengue. A few days in a private hospital.",
+      "text": "Dengue",
+      "visual": "A minimalist icon of a medical thermometer resting on a clean white hospital pillow.",
+      "image": "hospital bed"
+    },
+    {
+      "voice": "A bill like that can easily wipe out the whole six thousand.",
+      "text": "Savings gone",
+      "visual": "A crisp white hospital invoice lying on a desk next to an empty overturned piggy bank.",
+      "image": "medical bill"
+    },
+    {
+      "voice": "So who were you really saving for all year? The mosquito.",
+      "text": "You saved for the mosquito",
+      "visual": "An empty ceramic piggy bank sitting alone with a lone mosquito resting on top of it.",
+      "image": "empty piggy bank"
+    },
+    {
+      "voice": "Savings are for your goals. Surprise hospital bills need a different plan.",
+      "text": "Savings ≠ protection",
+      "visual": "A split view showing a glass jar labelled with travel icons on one side and a glowing protective shield on the other.",
+      "image": "savings shield"
+    },
+    {
+      "voice": "What if a small part of that 500 went into protecting the rest?",
+      "text": "Protect what you save",
+      "visual": "A single stack of coins dividing into a large pile and a small glowing stream flowing toward a shield symbol.",
+      "image": "financial protection"
+    },
+    {
+      "voice": "",
+      "text": "Figures are illustrations. For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "All that hard-earned savings gone in just a few days from a single hospital stay.\n🦟\nSavings are for your goals, not surprise medical bills.",
+  "hashtags": [
+    "#insurance",
+    "#dengue",
+    "#personalfinance",
+    "#savings"
+  ]
+}
