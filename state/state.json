@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075887,
+  "telegram_offset": 182075890,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -218,42 +218,62 @@
       "public_id": "reels-bot/2026-11-27-the-house-concept-how-to-build-your-fina",
       "media_id": "17943667311392547"
     },
-    "2026-12-04-saved-for-the-mosquito": {
-      "history": [
-        {
-          "status": "failed",
-          "at": "2026-12-04T17:34:57+00:00"
-        }
-      ],
-      "status": "failed",
-      "profile": "insurance",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    },
     "2026-12-04-your-medical-card-might-be-a-nokia-3310": {
       "history": [
         {
           "status": "pending_review",
           "at": "2026-12-04T17:39:18+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-08T01:10:45+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-08T01:11:42+00:00"
         }
       ],
-      "status": "pending_review",
+      "status": "published",
       "profile": "insurance",
       "telegram_message_id": 106,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1796405953/reels-bot/2026-12-04-your-medical-card-might-be-a-nokia-3310.mp4",
-      "public_id": "reels-bot/2026-12-04-your-medical-card-might-be-a-nokia-3310"
+      "public_id": "reels-bot/2026-12-04-your-medical-card-might-be-a-nokia-3310",
+      "media_id": "18134054818798537"
     },
     "2026-12-04-your-parents-were-your-first-medical-car": {
       "history": [
         {
           "status": "pending_review",
           "at": "2026-12-04T17:41:37+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-08T01:10:46+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-08T01:12:40+00:00"
+        }
+      ],
+      "status": "published",
+      "profile": "insurance",
+      "telegram_message_id": 107,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1796406094/reels-bot/2026-12-04-your-parents-were-your-first-medical-car.mp4",
+      "public_id": "reels-bot/2026-12-04-your-parents-were-your-first-medical-car",
+      "media_id": "18032067116698881"
+    },
+    "2026-12-04-saved-for-the-mosquito": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-08T01:14:57+00:00"
         }
       ],
       "status": "pending_review",
       "profile": "insurance",
-      "telegram_message_id": 107,
-      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1796406094/reels-bot/2026-12-04-your-parents-were-your-first-medical-car.mp4",
-      "public_id": "reels-bot/2026-12-04-your-parents-were-your-first-medical-car"
+      "telegram_message_id": 117,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1796692492/reels-bot/2026-12-04-saved-for-the-mosquito.mp4",
+      "public_id": "reels-bot/2026-12-04-saved-for-the-mosquito"
     }
   },
   "last_publish": {
