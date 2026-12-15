@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075897,
+  "telegram_offset": 182075900,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -283,6 +283,45 @@
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1796692492/reels-bot/2026-12-04-saved-for-the-mosquito.mp4",
       "public_id": "reels-bot/2026-12-04-saved-for-the-mosquito",
       "media_id": "18449784004194937"
+    },
+    "2026-12-15-do-hospitals-charge-more-if-you-have-ins": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-15T04:24:37+00:00"
+        }
+      ],
+      "status": "pending_review",
+      "profile": "insurance",
+      "telegram_message_id": 128,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797308672/reels-bot/2026-12-15-do-hospitals-charge-more-if-you-have-ins.mp4",
+      "public_id": "reels-bot/2026-12-15-do-hospitals-charge-more-if-you-have-ins"
+    },
+    "2026-12-15-myth-insurance-never-pays": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-15T04:26:41+00:00"
+        }
+      ],
+      "status": "pending_review",
+      "profile": "insurance",
+      "telegram_message_id": 129,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797308798/reels-bot/2026-12-15-myth-insurance-never-pays.mp4",
+      "public_id": "reels-bot/2026-12-15-myth-insurance-never-pays"
+    },
+    "2026-12-15-why-medical-card-premiums-go-up": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-15T04:28:41+00:00"
+        }
+      ],
+      "status": "pending_review",
+      "profile": "insurance",
+      "telegram_message_id": 130,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797308918/reels-bot/2026-12-15-why-medical-card-premiums-go-up.mp4",
+      "public_id": "reels-bot/2026-12-15-why-medical-card-premiums-go-up"
     }
   },
   "last_publish": {

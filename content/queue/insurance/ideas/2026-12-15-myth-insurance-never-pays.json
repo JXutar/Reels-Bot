@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-15-myth-insurance-never-pays",
+  "profile": "insurance",
+  "title": "MYTH: Insurance Never Pays?",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "Insurance never pays. Then why do so many claims get paid every single day?",
+      "text": "\"Insurance never pays\"?",
+      "visual": "A speech bubble graphic shattering into pieces against a clean background.",
+      "style": "hook",
+      "image": "broken speech bubble"
+    },
+    {
+      "voice": "You only hear the bad stories. Nobody posts: my claim got paid, all good.",
+      "text": "You only hear one side",
+      "visual": "A glowing smartphone screen displaying a blurry social media feed.",
+      "image": "social media feed"
+    },
+    {
+      "voice": "In Malaysia, insurers are regulated by Bank Negara Malaysia. They can't refuse a valid claim just because they feel like it.",
+      "text": "Insurers are regulated",
+      "visual": "A metallic shield standing protectively over a generic corporate building icon.",
+      "image": "protective shield"
+    },
+    {
+      "voice": "So why do some claims get stuck?",
+      "text": "So why the delays?",
+      "visual": "A digital document icon with a circular loading symbol spinning in the center.",
+      "image": "loading document"
+    },
+    {
+      "voice": "Because a claim needs four parties to do their part. The hospital, the agent, you, and the insurer.",
+      "text": "4 parties, 1 claim",
+      "visual": "Four glowing puzzle pieces floating apart, each representing a different stakeholder.",
+      "image": "four puzzle pieces"
+    },
+    {
+      "voice": "Maybe the doctor's report is late, because the doctor is on leave.",
+      "text": "Report delayed",
+      "visual": "A hospital building icon next to a calendar showing a pending date.",
+      "image": "hospital calendar"
+    },
+    {
+      "voice": "Maybe details on the form are missing or wrong. Or something wasn't declared when the policy was bought.",
+      "text": "Form incomplete",
+      "visual": "A clipboard document with a red exclamation mark highlighting a missing section.",
+      "image": "incomplete form"
+    },
+    {
+      "voice": "And a big claim soon after buying a policy can be investigated. That takes time.",
+      "text": "Checks take time",
+      "visual": "A magnifying glass examining a stack of paperwork under warm lighting.",
+      "image": "magnifying paperwork"
+    },
+    {
+      "voice": "When everyone does their part, claims usually go smoothly.",
+      "text": "Everyone does their part",
+      "visual": "Four colorful puzzle pieces clicking together perfectly with a subtle glow.",
+      "image": "completed puzzle"
+    },
+    {
+      "voice": "So declare honestly when you buy, keep your documents, and ask your agent to help when you claim.",
+      "text": "Make it smooth",
+      "visual": "A neat checklist graphic with glowing checkmarks next to abstract icons.",
+      "image": "checklist icon"
+    },
+    {
+      "voice": "",
+      "text": "For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Why do people say insurance never pays?\nThe reality behind valid claims.\nUnderstanding how the system actually works.",
+  "hashtags": [
+    "#InsuranceFacts",
+    "#FinancialLiteracy",
+    "#InsuranceClaims",
+    "#MoneyEducation"
+  ]
+}

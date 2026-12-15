@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-15-do-hospitals-charge-more-if-you-have-ins",
+  "profile": "insurance",
+  "title": "Do Hospitals Charge More If You Have Insurance?",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "Heard that hospitals charge you more if you have a medical card? Here's what's really going on.",
+      "text": "Myth or fact?",
+      "visual": "A sleek modern medical insurance card floating next to a large blank price tag and a stylized question mark symbol on a clean minimalist surface.",
+      "style": "hook",
+      "image": "medical card bill"
+    },
+    {
+      "voice": "Sometimes you'll even see two prices. One with insurance, one without.",
+      "text": "Two prices?",
+      "visual": "Two blank paper tags hanging side by side against a softly blurred hospital corridor backdrop.",
+      "image": "price tags comparison"
+    },
+    {
+      "voice": "But that lower price is often a discount. Some hospitals have funds to help patients without cover, like the elderly.",
+      "text": "It's a discount, not a markup",
+      "visual": "A compassionate nurse assisting a smiling elderly patient in a warm and welcoming hospital lounge.",
+      "image": "elderly patient care"
+    },
+    {
+      "voice": "So with a card, you're paying the normal price.",
+      "text": "Card = normal price",
+      "visual": "A set of balanced brass scales weighing a health card against a standard medical clipboard in a bright clinic.",
+      "image": "medical balance scale"
+    },
+    {
+      "voice": "And when your insurer pays, the bill gets checked against what's reasonable for that treatment.",
+      "text": "Your bill gets checked",
+      "visual": "A classic brass magnifying glass closely examining a detailed paper document on a physician's wooden desk.",
+      "image": "magnifying glass bill"
+    },
+    {
+      "voice": "If a surgery usually costs eight to twelve thousand and a bill comes in at twenty, it gets questioned.",
+      "text": "Too high? Sent back.",
+      "visual": "An auditor holding a red highlighter reviewing a tall stack of medical papers next to a standard reference chart.",
+      "image": "medical bill audit"
+    },
+    {
+      "voice": "Paying cash with no insurer? Nobody checks that bill but you.",
+      "text": "No card, no checks",
+      "visual": "An open leather wallet lying on a table beside an unfolded paper bill with no one around.",
+      "image": "wallet cash receipts"
+    },
+    {
+      "voice": "And overcharging wouldn't just cost the insurer. It would eat into your own limit.",
+      "text": "It protects your limit too",
+      "visual": "A glowing digital progress bar visibly decreasing on a modern tablet display resting on a clinical table.",
+      "image": "digital progress bar"
+    },
+    {
+      "voice": "Some panel hospitals even give discounts on rooms and treatment.",
+      "text": "Sometimes you pay less",
+      "visual": "A pristine, sunny private hospital room with a neatly made bed and a large panoramic window.",
+      "image": "private hospital room"
+    },
+    {
+      "voice": "So no, a medical card doesn't make you a target. It puts someone in your corner.",
+      "text": "Someone in your corner",
+      "visual": "A glowing metallic protective shield standing firmly beside a health card against a calm blue background.",
+      "image": "medical shield insurance"
+    },
+    {
+      "voice": "",
+      "text": "Figures are illustrations. Practices vary by hospital and insurer. For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Ever wondered why hospital bills look different with insurance?\n🏥\nIt often comes down to subsidized cash discounts versus standard regular rates.\nYour medical card actually keeps charges in check.",
+  "hashtags": [
+    "#medicalinsurance",
+    "#healthinsurance",
+    "#insurancemyths",
+    "#healthcarecosts"
+  ]
+}

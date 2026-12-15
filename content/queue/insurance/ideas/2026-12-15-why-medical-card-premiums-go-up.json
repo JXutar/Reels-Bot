@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-15-why-medical-card-premiums-go-up",
+  "profile": "insurance",
+  "title": "Why Medical Card Premiums Go Up",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "Your medical card premium went up again? Here's the honest answer.",
+      "text": "Premium went up again?",
+      "visual": "A clean close-up shot of a sleek insurance membership card resting on a wooden table beside a small glowing upward arrow symbol.",
+      "style": "hook",
+      "image": "medical insurance card"
+    },
+    {
+      "voice": "Yes, premiums can go up. That part is true.",
+      "text": "Yes, it can go up",
+      "visual": "An elegant three-dimensional upward-trending line chart glowing smoothly on a modern minimalist desk without any characters or markings.",
+      "image": "rising graph"
+    },
+    {
+      "voice": "Medical costs keep rising every year. And as we get older, the risk of needing a hospital goes up too.",
+      "text": "Costs up. Age up.",
+      "visual": "Two parallel glowing arrows climbing upward into the air against a soft neutral background representing progression and time.",
+      "image": "upward arrows"
+    },
+    {
+      "voice": "But now compare it with what a single hospital bill can cost.",
+      "text": "Premium vs hospital bill",
+      "visual": "A size comparison of two minimalist geometric blocks on a flat surface, one tiny wooden cube next to a massive towering monolithic pillar.",
+      "image": "size comparison blocks"
+    },
+    {
+      "voice": "A premium is a cost you can plan for. A big hospital bill isn't.",
+      "text": "Planned vs surprise",
+      "visual": "An orderly desk calendar next to an organized small pouch contrasted against a dramatic stack of loose sheets floating unpredictably.",
+      "image": "calendar desk planning"
+    },
+    {
+      "voice": "Thinking, I've paid for years and never used it? That's actually the best outcome.",
+      "text": "Never used it? Good.",
+      "visual": "A clean wooden calendar grid displaying gentle green checkmark symbols across several boxes in a serene sunlit room.",
+      "image": "calendar checkmark"
+    },
+    {
+      "voice": "Lots of people feel it's wasted. Until the year they need it.",
+      "text": "Until you need it",
+      "visual": "An important official document on a desk with a glowing miniature hospital building appearing beside it under soft studio lighting.",
+      "image": "hospital document"
+    },
+    {
+      "voice": "So the real question isn't, is it going up. It's, can I still afford it, and does it still fit me?",
+      "text": "Ask the right question",
+      "visual": "A balanced wooden scale sitting neatly on an office table beside a polished magnifying glass under warm daylight.",
+      "image": "balance scale"
+    },
+    {
+      "voice": "If it's getting heavy, talk to your agent about adjusting it. Don't just let it lapse.",
+      "text": "Adjust, don't drop",
+      "visual": "Hands carefully fine-tuning an elegant minimalist sliding control bar on a clean modern wooden panel.",
+      "image": "adjusting slider"
+    },
+    {
+      "voice": "",
+      "text": "For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Rising premiums can feel frustrating.\n📈\nA predictable monthly cost protects against sudden medical bills.\nNever needing to make a claim is actually the best-case scenario.",
+  "hashtags": [
+    "#insurancebasics",
+    "#medicalcard",
+    "#financialliteracy",
+    "#healthinsurance"
+  ]
+}
