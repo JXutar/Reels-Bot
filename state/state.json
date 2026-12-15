@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075890,
+  "telegram_offset": 182075897,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -267,13 +267,22 @@
         {
           "status": "pending_review",
           "at": "2026-12-08T01:14:57+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-15T04:15:34+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-15T04:17:10+00:00"
         }
       ],
-      "status": "pending_review",
+      "status": "published",
       "profile": "insurance",
       "telegram_message_id": 117,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1796692492/reels-bot/2026-12-04-saved-for-the-mosquito.mp4",
-      "public_id": "reels-bot/2026-12-04-saved-for-the-mosquito"
+      "public_id": "reels-bot/2026-12-04-saved-for-the-mosquito",
+      "media_id": "18449784004194937"
     }
   },
   "last_publish": {
