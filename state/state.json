@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075900,
+  "telegram_offset": 182075903,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -302,13 +302,22 @@
         {
           "status": "pending_review",
           "at": "2026-12-15T04:26:41+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-18T08:25:48+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-18T08:26:43+00:00"
         }
       ],
-      "status": "pending_review",
+      "status": "published",
       "profile": "insurance",
       "telegram_message_id": 129,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797308798/reels-bot/2026-12-15-myth-insurance-never-pays.mp4",
-      "public_id": "reels-bot/2026-12-15-myth-insurance-never-pays"
+      "public_id": "reels-bot/2026-12-15-myth-insurance-never-pays",
+      "media_id": "18142711885729161"
     },
     "2026-12-15-why-medical-card-premiums-go-up": {
       "history": [
