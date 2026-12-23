@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075952,
+  "telegram_offset": 182075954,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -431,6 +431,19 @@
       "telegram_message_id": 164,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797998122/reels-bot/2026-12-23-what-if-you-are-the-main-breadwinner.mp4",
       "public_id": "reels-bot/2026-12-23-what-if-you-are-the-main-breadwinner"
+    },
+    "2026-12-23-medical-card-or-education-fund-first": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-23T04:08:40+00:00"
+        }
+      ],
+      "status": "pending_review",
+      "profile": "insurance",
+      "telegram_message_id": 171,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797998914/reels-bot/2026-12-23-medical-card-or-education-fund-first.mp4",
+      "public_id": "reels-bot/2026-12-23-medical-card-or-education-fund-first"
     }
   },
   "last_publish": {

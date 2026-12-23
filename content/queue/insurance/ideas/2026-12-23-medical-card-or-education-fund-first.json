@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-23-medical-card-or-education-fund-first",
+  "profile": "insurance",
+  "title": "Medical Card or Education Fund First?",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "New parents: if you could only afford one for your child, which comes first?",
+      "text": "Which one first?",
+      "visual": "A cute baby bottle icon resting between two glowing gift boxes on a soft pastel background",
+      "style": "hook",
+      "image": "baby items boxes"
+    },
+    {
+      "voice": "If your budget allows, do both. That's always best.",
+      "text": "Both, if you can",
+      "visual": "A glowing checkmark floating gracefully above two side-by-side gift boxes",
+      "image": "checkboxes tick"
+    },
+    {
+      "voice": "But if you can only pick one, here's how to think about it.",
+      "text": "If you can only pick one",
+      "visual": "Two glowing boxes wobbling side by side while one gently fades into the background",
+      "image": "choosing option"
+    },
+    {
+      "voice": "Forget the education fund, and your child can still study. Maybe a local university instead of your first choice. But they still study.",
+      "text": "No education fund?",
+      "visual": "A traditional graduation cap resting beside a blurry outline of a university building",
+      "image": "graduation cap"
+    },
+    {
+      "voice": "Forget the medical card, and your child is hospitalised? That bill lands on you, all at once.",
+      "text": "No medical card?",
+      "visual": "A small hospital bed icon with a large glowing paper bill dropping down onto a leather wallet",
+      "image": "hospital bill"
+    },
+    {
+      "voice": "One is a detour. The other can be a real financial shock.",
+      "text": "Detour vs shock",
+      "visual": "A side-by-side comparison showing a graduation cap with a curved arrow and a heavy glowing bill",
+      "image": "scale comparison"
+    },
+    {
+      "voice": "So if you can only do one, start with the medical card.",
+      "text": "1. Medical card first",
+      "visual": "A glowing medical card icon shifting smoothly to the front position on a clean background",
+      "image": "priority choice"
+    },
+    {
+      "voice": "And start early. Some cover can even be arranged before your baby is born.",
+      "text": "The earlier, the better",
+      "visual": "A monthly calendar graphic showing early pregnancy months with a small protective shield icon",
+      "image": "pregnancy calendar"
+    },
+    {
+      "voice": "Then add the education fund when you can. Protect first, then save.",
+      "text": "Protect first, then save",
+      "visual": "Two glowing boxes with checkmarks next to a child icon progressing along a bright timeline",
+      "image": "timeline growth"
+    },
+    {
+      "voice": "",
+      "text": "For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Protecting your child starts with the right priorities.\nMedical needs come before future milestones.",
+  "hashtags": [
+    "#insurance",
+    "#parenting",
+    "#financialtips",
+    "#childinsurance"
+  ]
+}
