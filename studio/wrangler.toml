@@ -1,5 +1,5 @@
 # Reel Studio - Cloudflare Worker (API + website + scheduler)
-name = "reel-bot"
+name = "reels-bot"
 main = "worker/index.ts"
 compatibility_date = "2026-11-01"
 
