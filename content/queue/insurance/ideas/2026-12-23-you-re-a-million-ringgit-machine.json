@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-23-you-re-a-million-ringgit-machine",
+  "profile": "insurance",
+  "title": "You're a Million-Ringgit Machine",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "You might already be worth a million ringgit. You just haven't been paid it yet.",
+      "text": "You're worth RM1 million?",
+      "visual": "A sleek leather briefcase sitting under a spotlight with a glowing golden tag hovering above it in an elegant minimalist studio.",
+      "style": "hook",
+      "image": "leather briefcase"
+    },
+    {
+      "voice": "Say you start work at 25 and work until 55. That's 30 years.",
+      "text": "Age 25 to 55",
+      "visual": "A luminous horizontal pathway extending across a dark backdrop with a symbolic paper envelope resting at the starting point.",
+      "image": "career timeline"
+    },
+    {
+      "voice": "Earn 3,000 a month. That's 36,000 a year.",
+      "text": "RM36,000 a year",
+      "visual": "A neat stack of organized documents multiplying into a series of twelve orderly piles on a polished desk.",
+      "image": "stacked papers"
+    },
+    {
+      "voice": "Over 30 years, with zero pay rises, that's over a million ringgit.",
+      "text": "RM1,080,000",
+      "visual": "A tall towering skyscraper formed from stacked luminous golden blocks rising high into a modern studio space.",
+      "image": "tower growth"
+    },
+    {
+      "voice": "And nobody stays on the same salary for 30 years. You're likely worth far more.",
+      "text": "Probably much more",
+      "visual": "A dynamic architectural tower of glowing golden tiers expanding even higher with bright upward light beams surrounding it.",
+      "image": "growing tower"
+    },
+    {
+      "voice": "But there's one condition. You have to clock in, every working day, for 30 years.",
+      "text": "The condition",
+      "visual": "A minimalist desk calendar with rapidly flipping pages illuminated by soft morning sunlight.",
+      "image": "flipping calendar"
+    },
+    {
+      "voice": "Can you promise a year without a fever? Never mind 30 years without a serious illness or accident?",
+      "text": "Can you promise that?",
+      "visual": "A conceptual calendar grid floating in midair with glowing red warning emblems scattered across select days.",
+      "image": "calendar concept"
+    },
+    {
+      "voice": "Losing your job isn't the scary part. You can find another. Losing the ability to work is.",
+      "text": "The real risk",
+      "visual": "A conceptual split composition showing an open doorway leading to another bright doorway on one side, and a halted incomplete crystal column on the other.",
+      "image": "office doors"
+    },
+    {
+      "voice": "If that happens halfway, what happens to the rest of your million?",
+      "text": "What happens to the rest?",
+      "visual": "A glowing architectural pillar abruptly cut in half, with its upper section dissolving into transparent mist and faint outlines.",
+      "image": "incomplete pillar"
+    },
+    {
+      "voice": "That's what income protection is for. A small cost today to protect the income you haven't earned yet.",
+      "text": "Protect your future income",
+      "visual": "A translucent glowing energy shield enveloping an entire majestic tower made of light in a modern cinematic setting.",
+      "image": "shield protection"
+    },
+    {
+      "voice": "",
+      "text": "Figures are illustrations. For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Your greatest financial asset isn't your car or your savings.\n💼\nIt's your ability to wake up and earn an income every day.\nProtecting that future is where real security begins.",
+  "hashtags": [
+    "#financialliteracy",
+    "#incomeprotection",
+    "#personalfinance",
+    "#insurancetips"
+  ]
+}

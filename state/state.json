@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075940,
+  "telegram_offset": 182075941,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -383,6 +383,19 @@
       "telegram_message_id": 151,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797996816/reels-bot/2026-12-23-which-money-type-are-you.mp4",
       "public_id": "reels-bot/2026-12-23-which-money-type-are-you"
+    },
+    "2026-12-23-you-re-a-million-ringgit-machine": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-23T03:44:43+00:00"
+        }
+      ],
+      "status": "pending_review",
+      "profile": "insurance",
+      "telegram_message_id": 155,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797997479/reels-bot/2026-12-23-you-re-a-million-ringgit-machine.mp4",
+      "public_id": "reels-bot/2026-12-23-you-re-a-million-ringgit-machine"
     }
   },
   "last_publish": {
