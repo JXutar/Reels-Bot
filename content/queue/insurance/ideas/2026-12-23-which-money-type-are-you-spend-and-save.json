@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-23-which-money-type-are-you-spend-and-save",
+  "profile": "insurance",
+  "title": "Which money type are you? Spend and save.",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "Most people in their 20s fall into one of four types. Which one are you?",
+      "text": "Which type are you?",
+      "visual": "A minimalist 2x2 grid of four empty glowing squares against a dark background",
+      "style": "hook",
+      "image": "empty grid"
+    },
+    {
+      "voice": "Type one: great at spending, can't save a thing.",
+      "text": "1. Spends, can't save",
+      "visual": "A minimalist 2x2 grid with the top left square filled with glowing shopping bags flying out of an empty wallet",
+      "image": "shopping bags wallet"
+    },
+    {
+      "voice": "Type two: saves everything, can't bear to spend.",
+      "text": "2. Saves, won't spend",
+      "visual": "A minimalist 2x2 grid with the top right square filled with a ceramic piggy bank locked with a heavy padlock",
+      "image": "locked piggy bank"
+    },
+    {
+      "voice": "Type three: nothing to spend, nothing to save. Every month just breaks even.",
+      "text": "3. Just breaks even",
+      "visual": "A minimalist 2x2 grid with the bottom left square filled with a simple metal balance scale sitting perfectly level",
+      "image": "balance scale"
+    },
+    {
+      "voice": "And type four, the dream: you can spend, and you still save.",
+      "text": "4. Spend AND save",
+      "visual": "A minimalist 2x2 grid with the bottom right square glowing in gold containing a full leather wallet and a full piggy bank side by side",
+      "image": "gold glowing wallet"
+    },
+    {
+      "voice": "Everyone wants to be type four. So where are you right now?",
+      "text": "Where are you now?",
+      "visual": "A minimalist 2x2 grid with a bright glowing arrow moving between the squares and stopping on the golden square",
+      "image": "arrow grid"
+    },
+    {
+      "voice": "Here's one way to get there. Some savings plans pay out a little cash every year or two, while your main savings stay put.",
+      "text": "Small payouts, savings stay",
+      "visual": "A clear glass jar filled with glowing coins with a few coins popping out into a separate leather wallet",
+      "image": "coins jar"
+    },
+    {
+      "voice": "So you get something to enjoy along the way, and saving doesn't feel so painful.",
+      "text": "Enjoy now, save for later",
+      "visual": "A leather wallet buying a hot coffee and a small travel icon while a nearby glass jar remains completely full of coins",
+      "image": "coffee travel wallet"
+    },
+    {
+      "voice": "Spend a little. Save a lot. Type four isn't just for the rich.",
+      "text": "Type four is possible",
+      "visual": "A minimalist 2x2 grid highlighting a single glowing golden box in the corner",
+      "image": "golden box grid"
+    },
+    {
+      "voice": "",
+      "text": "Payouts depend on the plan. For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Most people fall into one of four money types in their 20s.\nFinding the right balance makes saving much easier.",
+  "hashtags": [
+    "#insurance",
+    "#personalfinance",
+    "#moneytips",
+    "#savings"
+  ]
+}

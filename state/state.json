@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075937,
+  "telegram_offset": 182075938,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -353,6 +353,19 @@
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797308918/reels-bot/2026-12-15-why-medical-card-premiums-go-up.mp4",
       "public_id": "reels-bot/2026-12-15-why-medical-card-premiums-go-up",
       "media_id": "18064881197803755"
+    },
+    "2026-12-23-which-money-type-are-you-spend-and-save": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-23T03:19:52+00:00"
+        }
+      ],
+      "status": "pending_review",
+      "profile": "insurance",
+      "telegram_message_id": 147,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797995988/reels-bot/2026-12-23-which-money-type-are-you-spend-and-save.mp4",
+      "public_id": "reels-bot/2026-12-23-which-money-type-are-you-spend-and-save"
     }
   },
   "last_publish": {
