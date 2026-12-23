@@ -64,9 +64,21 @@ async function api(req: Request, env: Env, path: string): Promise<Response> {
     return fail("bad request");
   }
 
+  // ---- health: which settings the website can see (yes/no only, never values) ----
+  if (path === "/api/health") {
+    const names = ["STUDIO_PASSWORD", "SESSION_SECRET", "ENGINE_SECRET", "GITHUB_TOKEN", "GEMINI_API_KEY",
+      "IG_USER_ID", "IG_ACCESS_TOKEN", "CLOUDINARY_CLOUD_NAME", "CLOUDINARY_API_KEY", "CLOUDINARY_API_SECRET"];
+    const e = env as unknown as Record<string, unknown>;
+    const found: Record<string, boolean> = {};
+    for (const n of names) found[n] = typeof e[n] === "string" && (e[n] as string).trim() !== "";
+    return json({ ok: true, version: "health-1", found });
+  }
+
   // ---- login ----
   if (path === "/api/login" && method === "POST") {
     const { password } = await body<{ password: string }>(req);
+    if (!(env.STUDIO_PASSWORD || "").trim())
+      return fail("The website can't see STUDIO_PASSWORD. Add it as a Secret on this Worker in Cloudflare.", 401);
     if (!passwordOk(env, password || "")) return fail("Wrong password", 401);
     return json({ ok: true }, 200, { "set-cookie": await makeSessionCookie(env) });
   }

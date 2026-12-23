@@ -35,7 +35,8 @@ export async function isLoggedIn(req: Request, env: Env): Promise<boolean> {
 }
 
 export function passwordOk(env: Env, given: string) {
-  return !!env.STUDIO_PASSWORD && safeEqual(given, env.STUDIO_PASSWORD);
+  const want = (env.STUDIO_PASSWORD || "").trim().replace(/^["']|["']$/g, "");
+  return !!want && safeEqual(given.trim(), want);
 }
 
 export function engineOk(req: Request, env: Env) {
