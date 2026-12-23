@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-23-which-money-type-are-you",
+  "profile": "insurance",
+  "title": "Which money type are you?",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "Most people in their 20s fall into one of four types. Which one are you?",
+      "text": "Which type are you?",
+      "visual": "A clean minimalist 2x2 grid of four empty glowing boxes against a dark background",
+      "style": "hook",
+      "image": "empty grid boxes"
+    },
+    {
+      "voice": "Type one: great at spending, can't save a thing.",
+      "text": "1. Spends, can't save",
+      "visual": "A 3D render of flying shopping bags emerging from an open empty leather wallet",
+      "image": "shopping bags wallet"
+    },
+    {
+      "voice": "Type two: saves everything, can't bear to spend.",
+      "text": "2. Saves, won't spend",
+      "visual": "A ceramic pink piggy bank secured with a heavy metallic padlock",
+      "image": "locked piggy bank"
+    },
+    {
+      "voice": "Type three: nothing to spend, nothing to save. Every month just breaks even.",
+      "text": "3. Just breaks even",
+      "visual": "A delicate brass balance scale sitting perfectly level with zero weight on either side",
+      "image": "balanced scale"
+    },
+    {
+      "voice": "And type four, the dream: you can spend, and you still save.",
+      "text": "4. Spend AND save",
+      "visual": "A glowing golden compartment in a grid with a full wallet and a full piggy bank side by side",
+      "image": "golden wallet savings"
+    },
+    {
+      "voice": "Everyone wants to be type four. So where are you right now?",
+      "text": "Where are you now?",
+      "visual": "A glowing futuristic arrow pointing directly toward a highlighted golden box in a grid",
+      "image": "glowing arrow grid"
+    },
+    {
+      "voice": "Here's one way to get there. Some savings plans pay out a little cash every year or two, while your main savings stay put.",
+      "text": "Small payouts, savings stay",
+      "visual": "A glass jar filling with coins while a few coins slide out into a separate small leather wallet",
+      "image": "coins jar wallet"
+    },
+    {
+      "voice": "So you get something to enjoy along the way, and saving doesn't feel so painful.",
+      "text": "Enjoy now, save for later",
+      "visual": "A glowing ceramic piggy bank next to a steaming cup of coffee and a small travel icon",
+      "image": "coffee travel savings"
+    },
+    {
+      "voice": "Spend a little. Save a lot. Type four isn't just for the rich.",
+      "text": "Type four is possible",
+      "visual": "A glowing 2x2 grid of boxes with one golden box shining brightly in the corner",
+      "image": "golden box grid"
+    },
+    {
+      "voice": "",
+      "text": "Payouts depend on the plan. For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Most of us fall into one of these four categories.\nFinding the right balance makes saving much easier.",
+  "hashtags": [
+    "#insurance",
+    "#personalfinance",
+    "#savingmoney",
+    "#financialtips"
+  ]
+}
