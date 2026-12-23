@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075941,
+  "telegram_offset": 182075952,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -359,13 +359,26 @@
         {
           "status": "pending_review",
           "at": "2026-12-23T03:19:52+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T03:49:34+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T03:49:35+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-23T03:50:37+00:00"
         }
       ],
-      "status": "pending_review",
+      "status": "published",
       "profile": "insurance",
       "telegram_message_id": 147,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797995988/reels-bot/2026-12-23-which-money-type-are-you-spend-and-save.mp4",
-      "public_id": "reels-bot/2026-12-23-which-money-type-are-you-spend-and-save"
+      "public_id": "reels-bot/2026-12-23-which-money-type-are-you-spend-and-save",
+      "media_id": "18138160582865021"
     },
     "2026-12-23-which-money-type-are-you": {
       "history": [
@@ -389,13 +402,35 @@
         {
           "status": "pending_review",
           "at": "2026-12-23T03:44:43+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T03:49:36+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-23T03:52:13+00:00"
+        }
+      ],
+      "status": "published",
+      "profile": "insurance",
+      "telegram_message_id": 155,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797997479/reels-bot/2026-12-23-you-re-a-million-ringgit-machine.mp4",
+      "public_id": "reels-bot/2026-12-23-you-re-a-million-ringgit-machine",
+      "media_id": "18119147987125093"
+    },
+    "2026-12-23-what-if-you-are-the-main-breadwinner": {
+      "history": [
+        {
+          "status": "pending_review",
+          "at": "2026-12-23T03:55:26+00:00"
         }
       ],
       "status": "pending_review",
       "profile": "insurance",
-      "telegram_message_id": 155,
-      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797997479/reels-bot/2026-12-23-you-re-a-million-ringgit-machine.mp4",
-      "public_id": "reels-bot/2026-12-23-you-re-a-million-ringgit-machine"
+      "telegram_message_id": 164,
+      "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797998122/reels-bot/2026-12-23-what-if-you-are-the-main-breadwinner.mp4",
+      "public_id": "reels-bot/2026-12-23-what-if-you-are-the-main-breadwinner"
     }
   },
   "last_publish": {

@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-23-what-if-you-are-the-main-breadwinner",
+  "profile": "insurance",
+  "title": "What If You Are The Main Breadwinner?",
+  "mode": "script",
+  "scenes": [
+    {
+      "voice": "If your family's house stood on four pillars, which one would be you?",
+      "text": "Which pillar are you?",
+      "visual": "A glowing house icon standing firmly on four distinct pillars against a dark background.",
+      "style": "hook",
+      "image": "house pillars"
+    },
+    {
+      "voice": "Picture two people who want to quit their jobs. One earns 2,000. One earns 20,000.",
+      "text": "RM2,000 vs RM20,000",
+      "visual": "Two glowing financial documents of different sizes floating side by side.",
+      "image": "salary comparison"
+    },
+    {
+      "voice": "On 2,000, the family says: quit, we'll find a part-time job and make it back.",
+      "text": "Easy to replace",
+      "visual": "A small financial document next to a minor supporting task icon.",
+      "image": "part time job"
+    },
+    {
+      "voice": "On 20,000, the family says: please don't. Who's going to earn that?",
+      "text": "Hard to replace",
+      "visual": "A large financial document beside a glowing question mark in empty space.",
+      "image": "question mark"
+    },
+    {
+      "voice": "The higher your income, the harder it is to replace. And usually, the bigger your debts too.",
+      "text": "Higher income, higher debt",
+      "visual": "An upward trending financial growth graph next to a rising debt indicator.",
+      "image": "debt graph"
+    },
+    {
+      "voice": "High income. Bigger loans. Young kids who still need you. Parents getting older.",
+      "text": "Four things, one person",
+      "visual": "Four distinct glowing pillars representing life responsibilities in a neat row.",
+      "image": "responsibilities"
+    },
+    {
+      "voice": "Most of it rests on one person bringing money home.",
+      "text": "All on one pillar",
+      "visual": "A house model resting entirely on a single glowing pillar of light.",
+      "image": "single pillar"
+    },
+    {
+      "voice": "If something else goes wrong, the house still stands. If that one pillar falls, everything shakes.",
+      "text": "If that pillar falls...",
+      "visual": "A single major pillar cracking under pressure while a house model tilts dangerously.",
+      "image": "cracked pillar"
+    },
+    {
+      "voice": "Income protection is a backup pillar. If you can't bring money home, it keeps the house standing.",
+      "text": "A backup pillar",
+      "visual": "A sturdy glowing shield replacing a broken pillar to support a steady house.",
+      "image": "shield backup"
+    },
+    {
+      "voice": "We happily get a million-ringgit medical card for doctors we've never met. Would protecting our family with the same be too much?",
+      "text": "Too much for family?",
+      "visual": "A medical cross symbol glowing next to a family silhouette icon.",
+      "image": "family medical"
+    },
+    {
+      "voice": "",
+      "text": "Figures are illustrations. For general education only. Not financial advice.",
+      "visual": "Simple end card",
+      "hold": 3.0
+    }
+  ],
+  "caption": "Your family's security rests on your income.\nProtecting that pillar keeps everything standing.",
+  "hashtags": [
+    "#IncomeProtection",
+    "#FinancialEducation",
+    "#SmartInsurance",
+    "#Breadwinner"
+  ]
+}
