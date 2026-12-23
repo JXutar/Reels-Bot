@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 182075954,
+  "telegram_offset": 182075983,
   "items": {
     "2026-11-02-waiting-period": {
       "history": [
@@ -424,26 +424,88 @@
         {
           "status": "pending_review",
           "at": "2026-12-23T03:55:26+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:37+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:39+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:40+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:41+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:44+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:49+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-23T05:52:08+00:00"
         }
       ],
-      "status": "pending_review",
+      "status": "published",
       "profile": "insurance",
       "telegram_message_id": 164,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797998122/reels-bot/2026-12-23-what-if-you-are-the-main-breadwinner.mp4",
-      "public_id": "reels-bot/2026-12-23-what-if-you-are-the-main-breadwinner"
+      "public_id": "reels-bot/2026-12-23-what-if-you-are-the-main-breadwinner",
+      "media_id": "18582190771078949"
     },
     "2026-12-23-medical-card-or-education-fund-first": {
       "history": [
         {
           "status": "pending_review",
           "at": "2026-12-23T04:08:40+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:42+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:45+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:46+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:48+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:50+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:52+00:00"
+        },
+        {
+          "status": "post_now",
+          "at": "2026-12-23T05:50:53+00:00"
+        },
+        {
+          "status": "published",
+          "at": "2026-12-23T05:53:02+00:00"
         }
       ],
-      "status": "pending_review",
+      "status": "published",
       "profile": "insurance",
       "telegram_message_id": 171,
       "video_url": "https://res.cloudinary.com/hqcrozwm/video/upload/v1797998914/reels-bot/2026-12-23-medical-card-or-education-fund-first.mp4",
-      "public_id": "reels-bot/2026-12-23-medical-card-or-education-fund-first"
+      "public_id": "reels-bot/2026-12-23-medical-card-or-education-fund-first",
+      "media_id": "18139641334668732"
     }
   },
   "last_publish": {
