@@ -134,6 +134,8 @@ def image_card(spec: str, rng: random.Random, out: Path, max_w: int = 860, max_h
             if not src.exists():
                 print(f"  (image file not found: {src})")
                 return None
+        elif spec.startswith("path:"):  # a file uploaded on the website (already downloaded)
+            src = Path(spec[5:].strip())
         elif _pixabay_key():
             src = _pixabay_photo(spec, rng)
         elif _pexels_key():

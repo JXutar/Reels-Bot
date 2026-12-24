@@ -1,45 +1,26 @@
 import type { Env } from "./env";
+import { hmac, safeEqual } from "./crypto";
 
-const COOKIE = "rs_session";
-const DAYS = 30;
-
-async function hmac(secret: string, data: string): Promise<string> {
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" },
-    false, ["sign"]);
-  const sig = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(data));
-  return btoa(String.fromCharCode(...new Uint8Array(sig))).replace(/[+/=]/g, (c) => ({ "+": "-", "/": "_", "=": "" }[c]!));
+/** The GitHub render job proves itself with ENGINE_SECRET. */
+export function engineOk(req: Request, env: Env) {
+  const given = req.headers.get("x-engine-secret") || "";
+  return !!env.ENGINE_SECRET && safeEqual(given, env.ENGINE_SECRET);
 }
 
-function safeEqual(a: string, b: string) {
-  if (a.length !== b.length) return false;
-  let diff = 0;
-  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return diff === 0;
-}
-
-export async function makeSessionCookie(env: Env): Promise<string> {
-  const expires = Date.now() + DAYS * 86400_000;
-  const payload = `owner.${expires}`;
-  const sig = await hmac(env.SESSION_SECRET, payload);
-  return `${COOKIE}=${payload}.${sig}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${DAYS * 86400}`;
-}
-
-export const clearCookie = `${COOKIE}=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0`;
-
-export async function isLoggedIn(req: Request, env: Env): Promise<boolean> {
-  const raw = (req.headers.get("cookie") || "").split(/;\s*/).find((c) => c.startsWith(`${COOKIE}=`));
-  if (!raw) return false;
-  const [who, exp, sig] = raw.slice(COOKIE.length + 1).split(".");
-  if (!who || !exp || !sig || Number(exp) < Date.now()) return false;
-  return safeEqual(sig, await hmac(env.SESSION_SECRET, `${who}.${exp}`));
-}
-
-export function passwordOk(env: Env, given: string) {
+/** Setup code for the very first (admin) account: the STUDIO_PASSWORD secret. Spaces/quotes ignored. */
+export function setupCodeOk(env: Env, given: string) {
   const want = (env.STUDIO_PASSWORD || "").trim().replace(/^["']|["']$/g, "");
   return !!want && safeEqual(given.trim(), want);
 }
 
-export function engineOk(req: Request, env: Env) {
-  const given = req.headers.get("x-engine-secret") || "";
-  return !!env.ENGINE_SECRET && safeEqual(given, env.ENGINE_SECRET);
+/** Signed, short-lived "state" for the Instagram connect round trip. */
+export async function makeState(env: Env, userId: number) {
+  const exp = Date.now() + 15 * 60_000;
+  return `${userId}.${exp}.${await hmac(env.SESSION_SECRET, `ig-state:${userId}.${exp}`)}`;
+}
+
+export async function readState(env: Env, state: string): Promise<number | null> {
+  const [id, exp, sig] = (state || "").split(".");
+  if (!id || !exp || !sig || Number(exp) < Date.now()) return null;
+  return safeEqual(sig, await hmac(env.SESSION_SECRET, `ig-state:${id}.${exp}`)) ? Number(id) : null;
 }

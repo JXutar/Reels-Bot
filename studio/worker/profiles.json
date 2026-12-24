@@ -42,7 +42,8 @@
         "token_secret": "IG_ACCESS_TOKEN",
         "trial_reel": true,
         "graduation": "MANUAL"
-      }
+      },
+      "handle": "@jx_mlg777"
     },
     "insurance": {
       "name": "insurance",
@@ -97,7 +98,8 @@
         "token_secret": "IG_ACCESS_TOKEN",
         "trial_reel": true,
         "graduation": "MANUAL"
-      }
+      },
+      "handle": "@jx_mlg777"
     },
     "stories": {
       "name": "stories",
@@ -143,7 +145,8 @@
         "token_secret": "IG_ACCESS_TOKEN",
         "trial_reel": true,
         "graduation": "MANUAL"
-      }
+      },
+      "handle": "@jx_mlg777"
     }
   }
 }

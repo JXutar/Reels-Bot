@@ -47,7 +47,8 @@ def write_ass(scene_words: list[list[tuple[str, float, float]]], total: float, s
     """scene_words: per scene, a list of (word, start, end) in *global* seconds.
     titles: optional (text, start, end, kind) per scene; kind "title" = headline above the picture,
             "card" = big centred text (for silent scenes such as an end card). *word* = accent colour."""
-    accent = _ass_color(style.get("accent", "#F5B942"))
+    accent = _ass_color(style.get("accent", "#F5B942"))                 # *starred* words in headlines
+    spoken = _ass_color(style.get("highlight") or style.get("accent", "#F5B942"))  # the word being said
     white = _ass_color(style.get("text", "#FFFFFF"))
     muted = _ass_color(style.get("muted", "#9FB3C8"), alpha=0x30)
     upper = style.get("caption_uppercase", True)
@@ -80,7 +81,7 @@ def write_ass(scene_words: list[list[tuple[str, float, float]]], total: float, s
                 for wj, (w2, _s, _e) in enumerate(chunk):
                     t = _escape(w2.upper() if upper else w2)
                     if wj == wi:
-                        parts.append(f"{{\\c{accent}\\fscx112\\fscy112}}{t}{{\\r}}")
+                        parts.append(f"{{\\c{spoken}\\fscx112\\fscy112}}{t}{{\\r}}")
                     else:
                         parts.append(t)
                 pop = "{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}" if wi == 0 else ""

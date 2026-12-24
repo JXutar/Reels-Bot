@@ -161,10 +161,26 @@ NO_TEXT = ("Absolutely no text, no words, no letters, no numbers, no captions, n
            "no speech bubbles anywhere in the image.")
 AI_CAPTION_Y = 1530
 AI_HANDLE_Y = 1625
+# where subtitles go: (subtitle y, handle y)
+CAPTION_POSITIONS = {"under": (1530, 1625), "over": (1250, 1625), "bottom": (1700, 1820)}
+
+
+def _frame_from_clip(clip: Path, out: Path) -> Path | None:
+    """One still from a video clip (used for the blurred background behind it)."""
+    for at in ("0.5", "0"):
+        try:
+            _ff("-ss", at, "-i", str(clip), "-frames:v", "1", str(out))
+            if out.exists() and out.stat().st_size > 0:
+                return out
+        except subprocess.CalledProcessError:
+            continue
+    return None
 
 
 def _is_card(scene: dict) -> bool:
     """Silent text-only scenes (e.g. an end card) are shown as big centred text, no picture."""
+    if scene.get("media_path"):
+        return False
     vis = (scene.get("visual") or "").strip().lower()
     txt = (scene.get("text") or "").strip().lower()
     return not (scene.get("voice") or "").strip() and (not vis or vis == txt or "end card" in vis or "title card" in vis)
@@ -173,6 +189,8 @@ def _is_card(scene: dict) -> bool:
 def _scene_picture(script: dict, scene: dict, i: int, profile: dict, work: Path, rng: random.Random):
     """Returns (path, source) for the scene's picture: your file -> AI image -> stock photo -> None."""
     vis_cfg = profile.get("visuals", {})
+    if scene.get("media_path") and scene.get("media_kind") == "image":  # uploaded on the website
+        return Path(scene["media_path"]), "your upload"
     spec = (scene.get("image") or "").strip()
     if spec.startswith("file:"):
         path = ASSETS_DIR / "images" / spec[5:].strip()
@@ -226,9 +244,12 @@ def clean_visual(text: str) -> str:
     return t
 
 
-def _prepare_frames(pic: Path | None, style: dict, work: Path, i: int, last_bg: Path | None):
+def _prepare_frames(pic: Path | None, style: dict, work: Path, i: int, last_bg: Path | None, card: bool = False):
     """Make the blurred full-screen background and the square picture (or reuse the last background)."""
     bg_path, sq_path = work / f"bg{i:02d}.png", work / f"sq{i:02d}.png"
+    if pic is None and card and style.get("cards_on_theme"):  # website reels: text cards sit on your colours
+        slides._background(style).convert("RGB").save(bg_path)
+        return bg_path, None
     if pic is None:
         clean_prev = last_bg.with_name(last_bg.stem + "_clean.png") if last_bg is not None else None
         if clean_prev is not None and clean_prev.exists():
@@ -296,13 +317,28 @@ def _render_ai_visuals(script: dict, profile: dict, work: Path, dummy_tts: bool)
         start, end = spans[i]
         seg_len = (end - start) + (XFADE if i < n - 1 else 0)
         card = _is_card(scene)
-        pic, src = (None, "card") if card else _scene_picture(script, scene, i, profile, work, rng)
+        clip = Path(scene["media_path"]) if scene.get("media_kind") == "video" and scene.get("media_path") else None
+        if clip is not None:
+            pic, src = _frame_from_clip(clip, work / f"clipframe{i:02d}.png"), "your clip"
+        else:
+            pic, src = (None, "card") if card else _scene_picture(script, scene, i, profile, work, rng)
         sources.append(src)
-        bg, sq = _prepare_frames(pic, style, work, i, last_bg)
-        last_bg = bg
+        bg, sq = _prepare_frames(pic, style, work, i, last_bg, card=card)
+        if not (card and style.get("cards_on_theme")):
+            last_bg = bg
         frames = max(1, int(round(seg_len * FPS)))
         seg = work / f"seg{i:02d}.mp4"
-        if sq:
+        if clip is not None:
+            # your clip, muted, filling the rounded frame (looped if it's shorter than the scene)
+            graph = (f"[1:v]scale={FRAME}:{FRAME}:force_original_aspect_ratio=increase,crop={FRAME}:{FRAME},"
+                     f"fps={FPS},setsar=1,format=rgba[c];[c][2:v]alphamerge[fg];"
+                     f"[0:v][fg]overlay=x={(1080 - FRAME) // 2}:y={FRAME_TOP}:shortest=1,format=yuv420p[v]")
+            _ff("-loop", "1", "-framerate", str(FPS), "-t", f"{seg_len:.3f}", "-i", str(bg),
+                "-stream_loop", "-1", "-t", f"{seg_len:.3f}", "-i", str(clip),
+                "-loop", "1", "-framerate", str(FPS), "-t", f"{seg_len:.3f}", "-i", str(mask),
+                "-filter_complex", graph, "-map", "[v]", "-an", "-frames:v", str(frames), "-r", str(FPS),
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(seg))
+        elif sq:
             zoom_in = i % 2 == 0
             z = f"1+0.10*on/{frames}" if zoom_in else f"1.10-0.10*on/{frames}"
             drift = ["0", "1", "-1"][i % 3]  # gentle sideways pan, varies by scene
@@ -342,8 +378,9 @@ def _render_ai_visuals(script: dict, profile: dict, work: Path, dummy_tts: bool)
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), str(video))
 
     # 3. headlines + word-by-word subtitles + handle, then add the voice
-    ass = captions.write_ass(scene_words, total, style, work / "captions.ass", caption_y=AI_CAPTION_Y,
-                             handle=style.get("handle", ""), handle_y=AI_HANDLE_Y,
+    cap_y, handle_y = CAPTION_POSITIONS.get(style.get("caption_position", "under"), CAPTION_POSITIONS["under"])
+    ass = captions.write_ass(scene_words, total, style, work / "captions.ass", caption_y=cap_y,
+                             handle=style.get("handle", ""), handle_y=handle_y,
                              titles=titles, title_y=AI_TITLE_Y)
     fonts = str(ASSETS_DIR / "fonts").replace(":", "\\:")
     ass_path = str(ass).replace(":", "\\:")
@@ -382,15 +419,33 @@ def _render_slides(script: dict, profile: dict, work: Path, dummy_tts: bool) -> 
 
 # ---------------------------------------------------------------- shared
 def _finish(joined: Path, final: Path, style: dict) -> Path:
-    """Optional background music, then web-friendly mp4."""
-    music = style.get("music")
-    music_path = ROOT / music if music else None
-    if music_path and music_path.exists():
-        vol = style.get("music_volume", 0.1)
-        _ff("-i", str(joined), "-stream_loop", "-1", "-i", str(music_path),
-            "-filter_complex", f"[1:a]volume={vol}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]",
-            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
-            "-movflags", "+faststart", str(final))
-    else:
+    """Optional background music and logo watermark, then a web-friendly mp4."""
+    music = style.get("music_path") or (str(ROOT / style["music"]) if style.get("music") else "")
+    music_path = Path(music) if music else None
+    if music_path is not None and not music_path.exists():
+        music_path = None
+    logo = Path(style["logo_path"]) if style.get("logo_path") and Path(style["logo_path"]).exists() else None
+    if music_path is None and logo is None:
         _ff("-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(final))
+        return final
+
+    total = _probe_duration(joined)
+    inputs, graph, vmap, amap = ["-i", str(joined)], [], "0:v", "0:a"
+    if logo is not None:
+        inputs += ["-loop", "1", "-i", str(logo)]
+        graph.append("[1:v]scale='if(gt(iw,ih),170,-2)':'if(gt(iw,ih),-2,170)',format=rgba,"
+                     "colorchannelmixer=aa=0.9[lg];[0:v][lg]overlay=x=W-w-44:y=56:shortest=1[v]")
+        vmap = "[v]"
+    if music_path is not None:
+        idx = 2 if logo is not None else 1
+        inputs += ["-stream_loop", "-1", "-i", str(music_path)]
+        vol = float(style.get("music_volume", 0.1))
+        fade_at = max(0.0, total - 1.5)
+        graph.append(f"[{idx}:a]volume={vol},afade=t=in:d=0.6,afade=t=out:st={fade_at:.2f}:d=1.5[m];"
+                     f"[0:a][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
+        amap = "[a]"
+    vcodec = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p"] if logo is not None \
+        else ["-c:v", "copy"]
+    _ff(*inputs, "-filter_complex", ";".join(graph), "-map", vmap, "-map", amap, *vcodec,
+        "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-t", f"{total:.3f}", "-movflags", "+faststart", str(final))
     return final

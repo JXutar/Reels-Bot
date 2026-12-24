@@ -45,9 +45,10 @@ def validate_script(script: dict, path: Path | str = "") -> None:
         if key not in script:
             problems.append(f"missing '{key}'")
     for i, scene in enumerate(script.get("scenes", [])):
-        if not (scene.get("voice") or "").strip() and not (scene.get("text") or "").strip():
-            problems.append(f"scene {i + 1} needs a 'voice' line or on-screen 'text'")
-    if not 1 <= len(script.get("scenes", [])) <= 25:
+        if not (scene.get("voice") or "").strip() and not (scene.get("text") or "").strip() \
+                and not scene.get("media_path"):
+            problems.append(f"scene {i + 1} needs a 'voice' line, on-screen 'text' or your own picture/clip")
+    if not 1 <= len(script.get("scenes", [])) <= 26:  # 25 + an automatic end card
         problems.append("needs 1-25 scenes")
     if problems:
         raise SystemExit(f"Invalid script {path}: " + "; ".join(problems))

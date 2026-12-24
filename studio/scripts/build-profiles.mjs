@@ -21,6 +21,7 @@ for (const file of readdirSync(join(repo, "config", "profiles"))) {
     banned_phrases: p.banned_phrases ?? null,
     caption: p.caption || {},
     instagram: p.instagram || {},
+    handle: (p.style && p.style.handle) || "",
   };
 }
 const out = { default_profile: settings.idea_default_profile || Object.keys(profiles)[0],

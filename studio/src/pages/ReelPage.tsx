@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { api, Reel, Scene, Script, STATUS_TEXT, when } from "../api";
+import { api, day, Me, Reel, Scene, Script, STATUS_TEXT, when } from "../api";
 import type { Go } from "../App";
+import StyleEditor from "../components/StyleEditor";
+import { MediaThumb, UploadButton } from "../components/Upload";
 
 const EDITABLE = ["draft", "ready", "failed", "rejected"];
 const BUSY = ["rendering", "queued", "posting"];
@@ -10,7 +12,8 @@ function localInputValue(d: Date) {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
 }
 
-export default function ReelPage({ id, go }: { id: string; go: Go }) {
+export default function ReelPage({ id, me, go }: { id: string; me: Me; go: Go }) {
+  const [tab, setTab] = useState<"scenes" | "style">("scenes");
   const [reel, setReel] = useState<Reel | null>(null);
   const [script, setScript] = useState<Script | null>(null);
   const [dirty, setDirty] = useState(false);
@@ -163,7 +166,19 @@ export default function ReelPage({ id, go }: { id: string; go: Go }) {
             )}
             {reel.status === "posting" && <p><span className="spinner small" /> Instagram is processing the video. This takes a minute or two.</p>}
             {reel.status === "posted" && (
-              <p className="notice">Posted as a trial reel. In Instagram, check how it does and tap "Share to everyone" when you're happy.</p>
+              <>
+                <p className="notice">Posted as a trial reel. In Instagram, check how it does and tap "Share to everyone" when you're happy.</p>
+                <button className="btn btn-quiet btn-block" disabled={!!busy}
+                  onClick={() => confirm("Remove this reel from Reel Studio? It stays on Instagram.") && run("delete", async () => { await api.remove(reel.id); go("/"); })}>
+                  Remove from Reel Studio
+                </button>
+              </>
+            )}
+            {reel.download_url && (
+              <div className="download">
+                <a className="btn btn-ink-outline btn-block" href={reel.download_url} download>Download video</a>
+                {reel.video_expires && <p className="hint">Kept until {day(reel.video_expires)}, then deleted to save space.</p>}
+              </div>
             )}
           </div>
 
@@ -184,7 +199,10 @@ export default function ReelPage({ id, go }: { id: string; go: Go }) {
         {/* ---------- right: storyboard ---------- */}
         <section className="board" aria-label="Scenes">
           <div className="board-head">
-            <h2>Scenes</h2>
+            <div className="segmented small" role="tablist" aria-label="Edit">
+              <button type="button" role="tab" aria-selected={tab === "scenes"} onClick={() => setTab("scenes")}>Scenes</button>
+              <button type="button" role="tab" aria-selected={tab === "style"} onClick={() => setTab("style")}>Style</button>
+            </div>
             {editable && (
               <div className="row-btns">
                 {dirty && <span className="muted">Unsaved changes</span>}
@@ -193,8 +211,13 @@ export default function ReelPage({ id, go }: { id: string; go: Go }) {
             )}
           </div>
           {editable && reel.video_url && dirty && (
-            <p className="hint">Changing scenes means making the video again. Caption-only changes keep this video.</p>
+            <p className="hint">Changing scenes or the style means making the video again. Caption-only changes keep this video.</p>
           )}
+          {tab === "style" && (
+            <StyleEditor style={script.style} fonts={me.fonts} uploads={me.uploads} disabled={!editable}
+              onChange={(st) => edit((s) => ({ ...s, style: st }))} />
+          )}
+          {tab === "scenes" && <>
           {!editable && <p className="hint">Scenes are locked while the reel is {STATUS_TEXT[reel.status].toLowerCase()}.</p>}
 
           <label htmlFor="title" className="sr">Title</label>
@@ -212,17 +235,33 @@ export default function ReelPage({ id, go }: { id: string; go: Go }) {
                   <label>Spoken line</label>
                   <textarea rows={2} value={sc.voice} disabled={!editable} placeholder="Leave empty for a silent text card"
                     onChange={(e) => editScene(i, { voice: e.target.value })} />
-                  <details open={!sc.visual ? false : undefined}>
-                    <summary>Picture{sc.visual ? `: ${sc.visual.slice(0, 60)}${sc.visual.length > 60 ? "…" : ""}` : ""}</summary>
-                    <textarea rows={2} value={sc.visual || ""} disabled={!editable}
-                      placeholder="Describe the picture: things, people, setting. No words or numbers."
-                      onChange={(e) => editScene(i, { visual: e.target.value })} />
-                  </details>
+                  {sc.media ? (
+                    <div className="scene-media">
+                      <MediaThumb media={sc.media} />
+                      <span className="media-name">Your {sc.media.kind === "video" ? "clip" : "picture"}
+                        {sc.media.kind === "video" && <small>Muted and looped to fit the scene</small>}</span>
+                      {editable && (
+                        <button type="button" className="btn btn-danger-quiet btn-small"
+                          onClick={() => editScene(i, { media: undefined })}>Use AI picture instead</button>
+                      )}
+                    </div>
+                  ) : (
+                    <details open={!sc.visual ? false : undefined}>
+                      <summary>Picture{sc.visual ? `: ${sc.visual.slice(0, 60)}${sc.visual.length > 60 ? "…" : ""}` : ""}</summary>
+                      <textarea rows={2} value={sc.visual || ""} disabled={!editable}
+                        placeholder="Describe the picture: things, people, setting. No words or numbers."
+                        onChange={(e) => editScene(i, { visual: e.target.value })} />
+                    </details>
+                  )}
                   <div className="scene-foot">
                     <label className="inline">Pause after
                       <input type="number" min={0} max={10} step={0.5} value={sc.pause_after || 0} disabled={!editable}
                         onChange={(e) => editScene(i, { pause_after: Number(e.target.value) || 0 })} /> s
                     </label>
+                    {editable && me.uploads && (
+                      <UploadButton kind="visual" label={sc.media ? "Replace picture or clip" : "Use my own picture or clip"}
+                        onUploaded={(m) => editScene(i, { media: m })} />
+                    )}
                     {editable && (
                       <span className="scene-tools">
                         <button type="button" className="icon-btn" aria-label={`Move scene ${i + 1} up`} disabled={i === 0} onClick={() => moveScene(i, -1)}>↑</button>
@@ -236,6 +275,7 @@ export default function ReelPage({ id, go }: { id: string; go: Go }) {
             ))}
           </ol>
           {editable && <button className="btn btn-quiet add-scene" onClick={addScene}>Add a scene</button>}
+          </>}
           {editable && (
             <div className="board-foot">
               <button className="btn btn-quiet" disabled={!dirty || !!busy} onClick={save}>Save</button>

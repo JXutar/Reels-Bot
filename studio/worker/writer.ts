@@ -13,6 +13,7 @@ export interface Profile {
   banned_phrases: string[] | null;
   caption: { footer?: string; default_hashtags?: string[] };
   instagram: { trial_reel?: boolean; graduation?: string };
+  handle?: string;
 }
 export const PROFILES = (profilesData as { profiles: Record<string, Profile> }).profiles;
 export const DEFAULT_PROFILE = (profilesData as { default_profile: string }).default_profile;
@@ -298,7 +299,7 @@ async function gemini(env: Env, prompt: string) {
 
 export async function ask(env: Env, prompt: string) {
   const p = writerAvailable(env);
-  if (!p) throw new Error("No AI writer set up. Add a GEMINI_API_KEY secret to the Worker.");
+  if (!p) throw new Error("No AI writer set up. Add your free Gemini key on the Settings page.");
   return p === "Claude" ? claude(env, prompt) : gemini(env, prompt);
 }
 

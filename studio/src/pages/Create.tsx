@@ -65,7 +65,7 @@ export default function Create({ me, go }: { me: Me; go: Go }) {
           placeholder={mode === "idea" ? "e.g. Why medical cards have a co-payment, explained simply" : SCRIPT_EXAMPLE} />
         <p className="hint">
           {mode === "idea"
-            ? me.writer ? `${me.writer} writes the script. You can edit every scene before making the video.` : "Add a GEMINI_API_KEY to the Worker to use this."
+            ? me.writer ? `${me.writer} writes the script. You can edit every scene before making the video.` : <>Add your free Gemini key in <a href="#/settings">Settings</a> to use this.</>
             : "Every VO and Text line is kept exactly as written. Use SCENE, Visual:, VO:, Text: and PAUSE lines."}
         </p>
       </div>
